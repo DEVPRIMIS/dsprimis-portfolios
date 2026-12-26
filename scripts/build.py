@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 import html, json, sys, pathlib
 
-SITE = "https://dsprimis-portfolio.zone.id"
-WA = "https://wa.me/50956880231"
-PHONE = "+509 5688 0231"
+SITE = "https://dsprimis.tech"
+WA = "https://wa.me/50955489775"
+PHONE = "+509 5548 9775"
 
 C = {
 "en": {
@@ -19,7 +19,7 @@ C = {
   "logo_alt": "DsPrimis logo",
   "cta1": "See my work", "cta2": "Message me on WhatsApp",
   "clock": "Local time",
-  "stats": [(2024, "Writing code since", 2000), (1, "Product live", 0), (2, "Products in development", 0), (14, "Languages on WhaRise", 0)],
+  "stats": [(2024, "Writing code since", 2000), (14, "Languages on WhaRise", 0), (3, "Backup email providers", 0), (2, "Products in development", 0)],
   "about_t": "About",
   "about_d": "Who I am and how I work.",
   "about": [
@@ -44,7 +44,7 @@ C = {
   ],
   "wr_note": "WhaRise is an independent service, not affiliated with WhatsApp or Meta.",
   "next_t": "In development",
-  "next": [("Product 02", "Details when it launches."), ("Product 03", "Details when it launches.")],
+  "next": [("Two new products", "I’ll present them here as soon as they’re live.")],
   "next_badge": "Building",
   "path_t": "Path",
   "path_d": "From my first lines of code to today.",
@@ -84,7 +84,7 @@ C = {
   "logo_alt": "Logo de DsPrimis",
   "cta1": "Voir mes projets", "cta2": "M’écrire sur WhatsApp",
   "clock": "Heure locale",
-  "stats": [(2024, "J’écris du code depuis", 2000), (1, "Produit en ligne", 0), (2, "Produits en développement", 0), (14, "Langues sur WhaRise", 0)],
+  "stats": [(2024, "J’écris du code depuis", 2000), (14, "Langues sur WhaRise", 0), (3, "Fournisseurs d’e-mail en secours", 0), (2, "Produits en développement", 0)],
   "about_t": "À propos",
   "about_d": "Qui je suis et comment je travaille.",
   "about": [
@@ -109,7 +109,7 @@ C = {
   ],
   "wr_note": "WhaRise est un service indépendant, non affilié à WhatsApp ni à Meta.",
   "next_t": "En développement",
-  "next": [("Produit 02", "Les détails à sa sortie."), ("Produit 03", "Les détails à sa sortie.")],
+  "next": [("Deux nouveaux produits", "Je les présenterai ici dès leur mise en ligne.")],
   "next_badge": "En cours",
   "path_t": "Parcours",
   "path_d": "De mes premières lignes de code à aujourd’hui.",
@@ -178,7 +178,7 @@ def page(c):
         for k, (h, p) in enumerate(c["hard"]))
     nxt = "".join(
         f'<article class="soon card" data-reveal style="--d:{k}"><div class="soon-top"><h4>{e(t)}</h4><span class="badge"><i aria-hidden="true"></i>{e(c["next_badge"])}</span></div>'
-        f'<div class="skel" aria-hidden="true"><b></b><b></b><b></b></div><p>{e(d)}</p></article>'
+        f'<p>{e(d)}</p></article>'
         for k, (t, d) in enumerate(c["next"]))
     path = "".join(
         f'<li data-step><span class="node" aria-hidden="true"></span><div><span class="year">{e(y)}</span><h3>{e(h)}</h3><p>{e(p)}</p></div></li>'
@@ -189,7 +189,7 @@ def page(c):
     syl = "".join(f'<li><a href="{e(u)}"{ext(u)}>{e(l)}</a></li>' for l, u in c["syrix_links"])
     links = "".join(
         f'<li><a href="{e(u)}"{ext(u)}><span class="via">{e(a)}</span><span class="handle">{e(v)}</span>{ARROW}</a></li>'
-        for a, v, u in c["links"])
+        for a, v, u in c["links"] if a != "WhatsApp")
 
     redir = ('var l=localStorage.getItem("lang");if(l==="fr"||(!l&&/^fr\\b/i.test(navigator.language||"")))location.replace("/fr"+location.hash);' if c["lang"] == "en" else "")
     return f'''<!doctype html>
