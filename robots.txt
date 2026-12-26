@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://dsprimis-portfolio.zone.id/sitemap.xml
