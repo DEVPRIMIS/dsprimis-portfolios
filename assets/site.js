@@ -110,20 +110,6 @@
     $$("[data-reveal]").forEach(function (n) { n.classList.add("in"); });
   }
 
-  var wordBlocks = $$("[data-words]").map(function (b) { return { el: b, words: $$(".w", b) }; });
-  function paintWords() {
-    wordBlocks.forEach(function (b) {
-      var r = b.el.getBoundingClientRect();
-      var start = innerHeight * .9, end = innerHeight * .35;
-      var p = Math.min(1, Math.max(0, (start - r.top) / (start - end + r.height * .6)));
-      var n = b.words.length;
-      b.words.forEach(function (w, i) {
-        var local = Math.min(1, Math.max(0, p * n - i));
-        w.style.setProperty("--o", (.18 + .82 * local).toFixed(3));
-      });
-    });
-  }
-
   var tl = $("[data-timeline]"), steps = $$("[data-step]");
   function paintTimeline() {
     if (!tl) return;
@@ -145,13 +131,12 @@
   function frame() {
     ticking = false;
     onScroll();
-    if (!reduce) { paintWords(); paintParallax(); }
+    if (!reduce) paintParallax();
     paintTimeline();
   }
   function req() { if (!ticking) { ticking = true; requestAnimationFrame(frame); } }
   addEventListener("scroll", req, { passive: true });
   addEventListener("resize", req);
-  if (reduce) wordBlocks.forEach(function (b) { b.words.forEach(function (w) { w.style.setProperty("--o", 1); }); });
 
   $$(".acc").forEach(function (li) {
     var b = $("button", li);
@@ -173,78 +158,13 @@
     });
   });
 
-  var rot = $("[data-rot]");
-  function startRotator() {
-    if (!rot) return;
-    var words = $$(".rot-w", rot), barEl = $(".rot-bar", rot), i = 0, hold = 2800;
-    rot.style.setProperty("--rt", hold + "ms");
-    function size(w) { rot.style.width = w.offsetWidth + "px"; }
-    words[0].classList.add("on");
-    size(words[0]);
-    if (reduce || words.length < 2) return;
-    function run() { barEl.classList.remove("run"); void barEl.offsetWidth; barEl.classList.add("run"); }
-    run();
-    setInterval(function () {
-      var cur = words[i]; i = (i + 1) % words.length; var nx = words[i];
-      cur.classList.remove("on"); cur.classList.add("out");
-      nx.classList.remove("out");
-      nx.classList.add("on");
-      size(nx);
-      setTimeout(function () { cur.classList.remove("out"); }, 700);
-      run();
-    }, hold);
-    addEventListener("resize", function () { size(words[i]); });
-  }
-
-  var typed = $("[data-type]");
-  function startTyping() {
-    if (!typed) return;
-    var ghost = $(".ghost", typed.parentNode), caret = $(".caret", typed.parentNode), pre = typed.parentNode;
-    if (reduce) { typed.innerHTML = ghost.innerHTML; placeCaret(); return; }
-    var chunks = [];
-    Array.prototype.forEach.call(ghost.childNodes, function (n) {
-      chunks.push({ cls: n.nodeType === 1 ? n.className : "", text: n.textContent });
-    });
-    var ci = 0, pos = 0, span = null;
-    function placeCaret() {
-      var range = document.createRange();
-      var last = typed.lastChild;
-      while (last && last.lastChild) last = last.lastChild;
-      if (!last) return;
-      range.setStart(last, last.textContent.length);
-      range.collapse(true);
-      var rr = range.getBoundingClientRect(), pr = pre.getBoundingClientRect();
-      if (!rr.height && !rr.width) return;
-      caret.style.setProperty("--cx", (rr.left - pr.left + 2) + "px");
-      caret.style.setProperty("--cy", (rr.top - pr.top + 2) + "px");
-    }
-    function step() {
-      if (ci >= chunks.length) { placeCaret(); return; }
-      var c = chunks[ci];
-      if (pos === 0) {
-        span = c.cls ? document.createElement("span") : document.createTextNode("");
-        if (c.cls) span.className = c.cls;
-        typed.appendChild(span);
-      }
-      var take = c.text.charAt(pos) === "\n" ? 1 : (Math.random() < .3 ? 2 : 1);
-      var add = c.text.substr(pos, take);
-      if (span.nodeType === 3) span.textContent += add; else span.textContent += add;
-      pos += take;
-      if (pos >= c.text.length) { ci++; pos = 0; }
-      placeCaret();
-      var delay = add.indexOf("\n") >= 0 ? 90 : 10 + Math.random() * 22;
-      setTimeout(step, delay);
-    }
-    setTimeout(step, 350);
-  }
-
   var tilt = $("[data-tilt]");
   if (tilt && fine && !reduce) {
     tilt.addEventListener("pointermove", function (ev) {
       var r = tilt.getBoundingClientRect();
       var x = (ev.clientX - r.left) / r.width - .5, y = (ev.clientY - r.top) / r.height - .5;
-      tilt.style.setProperty("--ry", (x * 8).toFixed(2) + "deg");
-      tilt.style.setProperty("--rx", (-y * 8).toFixed(2) + "deg");
+      tilt.style.setProperty("--ry", (x * 10).toFixed(2) + "deg");
+      tilt.style.setProperty("--rx", (-y * 10).toFixed(2) + "deg");
     });
     tilt.addEventListener("pointerleave", function () { tilt.style.setProperty("--ry", "0deg"); tilt.style.setProperty("--rx", "0deg"); });
   }
@@ -271,8 +191,6 @@
 
   function begin() {
     root.classList.add("ready");
-    startRotator();
-    startTyping();
     frame();
   }
 
@@ -282,7 +200,7 @@
   var scr = document.createElement("div");
   scr.className = "intro-screen";
   scr.setAttribute("aria-hidden", "true");
-  scr.innerHTML = "<div><b>DP</b><i></i><span>0</span></div>";
+  scr.innerHTML = "<div><img src=\"/assets/logo-mark.webp\" width=\"120\" height=\"120\" alt=\"\"><i></i><span>0</span></div>";
   document.body.appendChild(scr);
   var num = $("span", scr), t0 = performance.now();
   (function count(t) {
