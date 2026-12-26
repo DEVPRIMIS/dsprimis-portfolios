@@ -1,15 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://dsprimis-portfolio.zone.id/</loc>
+    <loc>https://dsprimis.tech/</loc>
     <lastmod>2026-12-26</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dsprimis-portfolio.zone.id/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://dsprimis-portfolio.zone.id/fr"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dsprimis.tech/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dsprimis.tech/fr"/>
   </url>
   <url>
-    <loc>https://dsprimis-portfolio.zone.id/fr</loc>
+    <loc>https://dsprimis.tech/fr</loc>
     <lastmod>2026-12-26</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dsprimis-portfolio.zone.id/"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://dsprimis-portfolio.zone.id/fr"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dsprimis.tech/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://dsprimis.tech/fr"/>
   </url>
 </urlset>

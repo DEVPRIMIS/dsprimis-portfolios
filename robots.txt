@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://dsprimis-portfolio.zone.id/sitemap.xml
+Sitemap: https://dsprimis.tech/sitemap.xml
