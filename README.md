@@ -14,10 +14,10 @@ This site presents my path since 2024, my live product [WhaRise](https://wharise
 
 The site is plain HTML, CSS and JavaScript, with no framework and no dependencies.
 
-- **Motion.** An intro screen plays on the first visit of a session. The hero headline reveals line by line, the middle word rotates, and a code card types itself out. Below that, counters count up and the About statement lights up word by word as you scroll. The timeline fills as you read, the phone screenshot moves with parallax, and the theme switch spreads out in a circle. Buttons follow the pointer slightly. All motion turns off for visitors who ask for reduced motion.
+- **Motion.** An intro screen with the logo plays on the first visit of a session. The name reveals letter by letter, and the logo glows and reacts to the pointer. Counters count up, sections fade in as you scroll, the timeline fills as you read, and the phone screenshot moves with parallax. The theme switch spreads out in a circle. All motion turns off for visitors who ask for reduced motion.
 - **Bilingual.** English and French pages are generated from one content file. A visitor whose browser is set to French lands on `/fr`, and a language they pick themselves is remembered.
 - **Light and dark themes.** The site follows the system setting, and visitors can switch theme by hand.
-- **Fast on slow connections.** The HTML, CSS and JS together weigh about 64 KB before compression. Images are WebP and load lazily. The font is one variable file hosted with the site.
+- **Fast on slow connections.** The HTML, CSS and JS together weigh about 57 KB before compression. Images are WebP and load lazily. The fonts are hosted with the site.
 - **Accessible.** The markup is semantic, with a skip link and visible keyboard focus. Contrast is checked in both themes.
 - **Private by default.** There is no analytics, tracking or cookie banner.
 - **Search and sharing.** Each page has a canonical URL, `hreflang` links, Open Graph tags and JSON-LD (`Person`). The repo also includes `sitemap.xml` and `robots.txt`.
@@ -32,7 +32,8 @@ The site is plain HTML, CSS and JavaScript, with no framework and no dependencie
 ├── assets/
 │   ├── site.css
 │   ├── site.js           animations, local clock, theme, menu, language memory
-│   ├── fonts/            DM Sans variable, WOFF (SIL Open Font License)
+│   ├── fonts/            Inter, WOFF (SIL Open Font License)
+│   ├── logo.webp         official logo
 │   ├── og.png            social preview image
 │   └── wharise-*.webp    product screenshots
 ├── scripts/build.py      content (EN + FR) and page generator
@@ -71,6 +72,6 @@ The site is deployed on [Vercel](https://vercel.com) as a static site, with no b
 
 ## License
 
-© 2026 Fritz (DsPrimis). The code is published so others can read it. The written content, the WhaRise screenshots and the personal information belong to me and may not be reused without permission.
+© 2026 Fritz (DsPrimis). The code is published so others can read it. The logo, the written content, the WhaRise screenshots and the personal information belong to me and may not be reused without permission.
 
-DM Sans is licensed under the SIL Open Font License 1.1 (see `assets/fonts/OFL.txt`).
+Inter is licensed under the SIL Open Font License 1.1 (see `assets/fonts/OFL.txt`).
