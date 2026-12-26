@@ -32,7 +32,6 @@ C = {
   "theme": "Switch between light and dark", "theme_short": "Theme",
   "search": "Search", "search_ph": "Go to a section or a link…", "search_empty": "Nothing found", "search_hint": "to open",
   "go_section": "Section", "go_link": "Link", "go_action": "Action", "lang_action": "Version française",
-  "status": "Available for freelance work",
   "role": "Full-stack developer in Port-de-Paix, Haiti",
   "lead": "I’m Fritz. I’ve been coding since 2024 and taught myself, one project at a time. Today I build complete web applications, from the server to the interface. My first product, WhaRise, is live.",
   "cta1": "See my work", "cta2": "Message me on WhatsApp",
@@ -47,18 +46,11 @@ C = {
   ],
   "work_t": "Work", "work_d": "One product live, two in development.",
   "wr_status": "Live", "wr_visit": "Visit wharise.site",
-  "wr_lead": "WhaRise helps WhatsApp Channel owners grow their channel: followers, post reactions, poll votes and automatic reactions on every new post. Customers pay with tokens or a monthly plan, and developers get an API.",
-  "wr_role_t": "My role", "wr_role": "I built it alone: product, design, front end, back end, payments, emails, server and support.",
+  "wr_label": "Main product",
+  "wr_tag": "Grow your WhatsApp channel.",
+  "wr_lead": "A platform for WhatsApp Channel owners: followers, reactions, poll votes and automatic reactions on every new post. Pay with tokens or a monthly plan.",
+  "wr_feats": ["Followers", "Reactions", "Poll votes", "AutoReact", "Public API", "14 languages"],
   "wr_alt_desk": "WhaRise home page on a desktop screen", "wr_alt_mob": "WhaRise home page on a phone",
-  "spec_t": "Project sheet",
-  "spec": [("Stack", "Next.js 14, TypeScript, Tailwind CSS, PostgreSQL, Redis"), ("Payments", "Stripe, Haitian mobile money coming soon"), ("Languages", "14, including Arabic (right to left)"), ("Hosting", "Linux server (VPS)"), ("Status", "Live since 2026")],
-  "hard_t": "Technical challenges",
-  "hard": [
-    ("Proving every delivery", "WhaRise compares the counter before and after each order. Whatever didn’t arrive is refunded automatically."),
-    ("Protecting the platform", "Free bonuses attract fake accounts. I built a protection layer that catches them without blocking real customers."),
-    ("Fourteen languages", "Every screen, every email and the API documentation are translated, including Arabic, which reads right to left."),
-    ("A public API", "Developers can place orders from their own code, with an API key and full documentation."),
-  ],
   "wr_note": "WhaRise is an independent service, not affiliated with WhatsApp or Meta.",
   "next_t": "In development",
   "next": [("Two new products", "I’ll present them here as soon as they’re live.")],
@@ -80,7 +72,7 @@ C = {
     ("2025", "Learning by building", "Small tools, automations and websites, each a little more serious than the last."),
     ("2026", "Co-founded Syrix Vision Company", "A community of developers and digital creators, started with InconnuBoy."),
     ("2026", "Launched WhaRise", "My first complete product in production."),
-    ("Now", "What comes next", "Two products in development, and open to freelance work."),
+    ("Now", "What comes next", "Two products in development."),
   ],
   "tools_t": "Stack", "tools_d": "The tools behind WhaRise and my client work.",
   "tools": [("Languages", ["TypeScript", "JavaScript", "Python", "PHP"]), ("Front end", ["React", "Next.js", "Tailwind CSS", "HTML", "CSS"]), ("Back end", ["Node.js", "PostgreSQL", "Redis"]), ("Infrastructure and services", ["Linux", "nginx", "Vercel", "Git", "GitHub", "Stripe", "Cloudflare", "Resend"])],
@@ -88,7 +80,7 @@ C = {
   "syrix_h": "Syrix Vision Company",
   "syrix": "I co-founded Syrix Vision Company with InconnuBoy. It’s a small, selective community of about fifteen developers and digital creators working on web, mobile, AI, security and cloud. We build tools we need, then share them.",
   "syrix_links": [("syrix-vision.xyz", "https://syrix-vision.xyz", ""), ("GitHub", "https://github.com/SYRIX-COMPANY", "github"), ("Instagram", "https://www.instagram.com/syrixcompany", "instagram"), ("syrixcompany@gmail.com", "mailto:syrixcompany@gmail.com", "")],
-  "contact_t": "Contact", "contact_d": "For freelance work or a collaboration. WhatsApp is the fastest way to reach me.",
+  "contact_t": "Contact", "contact_d": "For a project or a collaboration, write to me. WhatsApp is the fastest way to reach me.",
   "copy": "Copy number", "copied": "Copied",
   "now": "In Port-de-Paix it’s", "day": "Daytime here", "night": "Night here, I’ll reply in the morning",
   "follow": "Find me on",
@@ -104,7 +96,6 @@ C = {
   "theme": "Passer du mode clair au mode sombre", "theme_short": "Thème",
   "search": "Rechercher", "search_ph": "Aller à une section ou un lien…", "search_empty": "Aucun résultat", "search_hint": "pour ouvrir",
   "go_section": "Section", "go_link": "Lien", "go_action": "Action", "lang_action": "English version",
-  "status": "Disponible pour des missions freelance",
   "role": "Développeur full-stack à Port-de-Paix, Haïti",
   "lead": "Je m’appelle Fritz. Je code depuis 2024 et j’ai appris seul, projet après projet. Aujourd’hui, je crée des applications web complètes, du serveur à l’interface. Mon premier produit, WhaRise, est en ligne.",
   "cta1": "Voir mes projets", "cta2": "M’écrire sur WhatsApp",
@@ -119,18 +110,11 @@ C = {
   ],
   "work_t": "Projets", "work_d": "Un produit en ligne, deux en développement.",
   "wr_status": "En ligne", "wr_visit": "Visiter wharise.site",
-  "wr_lead": "WhaRise aide les propriétaires de chaînes WhatsApp à faire grandir leur chaîne : abonnés, réactions, votes de sondage et réactions automatiques sur chaque nouvelle publication. On paie avec des tokens ou un abonnement, et les développeurs ont accès à une API.",
-  "wr_role_t": "Mon rôle", "wr_role": "Je l’ai construit seul : produit, design, front-end, back-end, paiements, e-mails, serveur et support.",
+  "wr_label": "Produit principal",
+  "wr_tag": "Faites grandir votre chaîne WhatsApp.",
+  "wr_lead": "Une plateforme pour les propriétaires de chaînes WhatsApp : abonnés, réactions, votes de sondage et réactions automatiques sur chaque nouvelle publication. Paiement en tokens ou par abonnement.",
+  "wr_feats": ["Abonnés", "Réactions", "Votes de sondage", "AutoReact", "API publique", "14 langues"],
   "wr_alt_desk": "Page d’accueil de WhaRise sur un écran d’ordinateur", "wr_alt_mob": "Page d’accueil de WhaRise sur un téléphone",
-  "spec_t": "Fiche du projet",
-  "spec": [("Technologies", "Next.js 14, TypeScript, Tailwind CSS, PostgreSQL, Redis"), ("Paiements", "Stripe, paiement mobile haïtien bientôt"), ("Langues", "14, dont l’arabe (droite à gauche)"), ("Hébergement", "Serveur Linux (VPS)"), ("Statut", "En ligne depuis 2026")],
-  "hard_t": "Défis techniques",
-  "hard": [
-    ("Prouver chaque livraison", "WhaRise compare le compteur avant et après chaque commande. Ce qui n’est pas arrivé est remboursé automatiquement."),
-    ("Protéger la plateforme", "Les bonus gratuits attirent les faux comptes. J’ai mis en place une protection qui les repère sans bloquer les vrais clients."),
-    ("Quatorze langues", "Chaque écran, chaque e-mail et la documentation de l’API sont traduits, y compris l’arabe, qui se lit de droite à gauche."),
-    ("Une API publique", "Les développeurs peuvent passer des commandes depuis leur propre code, avec une clé API et une documentation complète."),
-  ],
   "wr_note": "WhaRise est un service indépendant, non affilié à WhatsApp ni à Meta.",
   "next_t": "En développement",
   "next": [("Deux nouveaux produits", "Je les présenterai ici dès leur sortie.")],
@@ -152,7 +136,7 @@ C = {
     ("2025", "Apprendre en construisant", "De petits outils, des automatisations et des sites web, chacun un peu plus sérieux que le précédent."),
     ("2026", "Cofondateur de Syrix Vision Company", "Une communauté de développeurs et de créateurs numériques, lancée avec InconnuBoy."),
     ("2026", "Lancement de WhaRise", "Mon premier produit complet en production."),
-    ("Aujourd’hui", "La suite", "Deux produits en développement, et disponible pour des missions freelance."),
+    ("Aujourd’hui", "La suite", "Deux produits en développement."),
   ],
   "tools_t": "Stack", "tools_d": "Les outils derrière WhaRise et mes projets clients.",
   "tools": [("Langages", ["TypeScript", "JavaScript", "Python", "PHP"]), ("Front-end", ["React", "Next.js", "Tailwind CSS", "HTML", "CSS"]), ("Back-end", ["Node.js", "PostgreSQL", "Redis"]), ("Infrastructure et services", ["Linux", "nginx", "Vercel", "Git", "GitHub", "Stripe", "Cloudflare", "Resend"])],
@@ -160,7 +144,7 @@ C = {
   "syrix_h": "Syrix Vision Company",
   "syrix": "J’ai cofondé Syrix Vision Company avec InconnuBoy. C’est une petite communauté sélective d’une quinzaine de développeurs et de créateurs numériques, qui travaillent sur le web, le mobile, l’IA, la sécurité et le cloud. Nous créons les outils dont nous avons besoin, puis nous les partageons.",
   "syrix_links": [("syrix-vision.xyz", "https://syrix-vision.xyz", ""), ("GitHub", "https://github.com/SYRIX-COMPANY", "github"), ("Instagram", "https://www.instagram.com/syrixcompany", "instagram"), ("syrixcompany@gmail.com", "mailto:syrixcompany@gmail.com", "")],
-  "contact_t": "Contact", "contact_d": "Pour une mission freelance ou une collaboration. Le plus rapide, c’est WhatsApp.",
+  "contact_t": "Contact", "contact_d": "Pour un projet ou une collaboration, écrivez-moi. Le plus rapide, c’est WhatsApp.",
   "copy": "Copier le numéro", "copied": "Copié",
   "now": "À Port-de-Paix, il est", "day": "En journée ici", "night": "C’est la nuit ici, je réponds le matin",
   "follow": "Me suivre",
@@ -202,12 +186,7 @@ def page(c):
     services = "".join(
         f'<article class="svc card" data-reveal style="--d:{k}"><span class="svc-ic">{icon(ic, 22)}</span><h3>{e(t)}</h3><p>{e(d)}</p></article>'
         for k, (ic, t, d) in enumerate(c["services"]))
-    spec = "".join(f'<div><dt>{e(a)}</dt><dd>{e(b)}</dd></div>' for a, b in c["spec"])
-    hard = "".join(
-        f'<li class="acc{" open" if k == 0 else ""}"><h4><button type="button" aria-expanded="{"true" if k == 0 else "false"}" aria-controls="hard-{k}" id="hard-b{k}">'
-        f'<span>{e(h)}</span><i aria-hidden="true"></i></button></h4>'
-        f'<div class="acc-p" id="hard-{k}" role="region" aria-labelledby="hard-b{k}"><div><p>{e(p)}</p></div></div></li>'
-        for k, (h, p) in enumerate(c["hard"]))
+    feats = "".join(f"<li>{e(f)}</li>" for f in c["wr_feats"])
     nxt = "".join(
         f'<article class="soon card" data-reveal><div><h4>{e(t)}</h4><p>{e(d)}</p></div><span class="badge"><i aria-hidden="true"></i>{e(c["next_badge"])}</span></article>'
         for t, d in c["next"])
@@ -294,7 +273,6 @@ def page(c):
     <div class="hero-bg" aria-hidden="true"></div>
     <div class="wrap hero-in">
       <div class="hero-main">
-        <p class="pill" data-hero="0"><span class="pulse" aria-hidden="true"></span>{e(c["status"])}</p>
         <h1 id="hero-t"><span class="name" aria-label="DsPrimis"><span aria-hidden="true">{letters}</span></span><span class="role" data-hero="2">{e(c["role"])}</span></h1>
         <p class="lead" data-hero="3">{e(c["lead"])}</p>
         <p class="actions" data-hero="4"><a class="btn" href="#work" data-magnet><span>{e(c["cta1"])}</span></a><a class="btn btn-2" href="{WA}" target="_blank" rel="noopener" data-magnet>{icon("whatsapp", 17, "ic wa")}<span>{e(c["cta2"])}</span></a></p>
@@ -323,20 +301,17 @@ def page(c):
       <div class="project-head">
         <div class="project-id">
           <img src="/assets/wharise-icon.svg" width="48" height="48" alt="">
-          <div><h3>WhaRise</h3><a class="plain" href="https://wharise.site" target="_blank" rel="noopener">wharise.site</a></div>
+          <div><p class="plabel">{e(c["wr_label"])}</p><h3>WhaRise</h3></div>
         </div>
         <span class="status"><span class="pulse" aria-hidden="true"></span>{e(c["wr_status"])}</span>
       </div>
+      <p class="project-tag">{e(c["wr_tag"])}</p>
       <p class="project-lead">{e(c["wr_lead"])}</p>
-      <p class="role-line"><strong>{e(c["wr_role_t"])}.</strong> {e(c["wr_role"])}</p>
+      <ul class="feats">{feats}</ul>
       <figure class="shots" data-parallax>
         <div class="shot-desk"><img src="/assets/wharise-desktop.webp" width="1920" height="1200" alt="{e(c["wr_alt_desk"])}" loading="lazy" decoding="async"></div>
         <div class="shot-mob" data-speed><img src="/assets/wharise-mobile.webp" width="780" height="1688" alt="{e(c["wr_alt_mob"])}" loading="lazy" decoding="async"></div>
       </figure>
-      <div class="project-grid">
-        <section aria-labelledby="spec-t"><h4 id="spec-t" class="sub">{e(c["spec_t"])}</h4><dl class="sheet">{spec}</dl></section>
-        <section aria-labelledby="hard-t"><h4 id="hard-t" class="sub">{e(c["hard_t"])}</h4><ul class="accs">{hard}</ul></section>
-      </div>
       <div class="project-foot"><p class="note">{e(c["wr_note"])}</p><a class="btn" href="https://wharise.site" target="_blank" rel="noopener" data-magnet><span>{e(c["wr_visit"])}</span>{icon("i-ext", 16, "ic")}</a></div>
     </article>
     <h3 class="sub next-t" data-reveal>{e(c["next_t"])}</h3>
