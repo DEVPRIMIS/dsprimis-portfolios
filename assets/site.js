@@ -231,15 +231,6 @@
   addEventListener("scroll", req, { passive: true });
   addEventListener("resize", req);
 
-  $$(".acc").forEach(function (li) {
-    var b = $("button", li);
-    b.addEventListener("click", function () {
-      var open = !li.classList.contains("open");
-      li.classList.toggle("open", open);
-      b.setAttribute("aria-expanded", String(open));
-    });
-  });
-
   $$("[data-copy]").forEach(function (btn) {
     var label = $("span", btn), base = label.textContent;
     btn.addEventListener("click", function () {
