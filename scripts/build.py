@@ -84,7 +84,7 @@ C = {
   "copy": "Copy number", "copied": "Copied",
   "now": "In Port-de-Paix it’s", "day": "Daytime here", "night": "Night here, I’ll reply in the morning",
   "follow": "Find me on",
-  "foot": "Fritz (DsPrimis). Designed and built in Port-de-Paix.",
+  "foot": "DsPrimis. All rights reserved.",
   "totop": "Back to top",
 },
 "fr": {
@@ -148,7 +148,7 @@ C = {
   "copy": "Copier le numéro", "copied": "Copié",
   "now": "À Port-de-Paix, il est", "day": "En journée ici", "night": "C’est la nuit ici, je réponds le matin",
   "follow": "Me suivre",
-  "foot": "Fritz (DsPrimis). Conçu et développé à Port-de-Paix.",
+  "foot": "DsPrimis. Tous droits réservés.",
   "totop": "Haut de page",
 },
 }
@@ -168,7 +168,17 @@ def tech_chip(name):
     ic, col = TECH[name]
     return f'<li style="--c:{col}">{icon(ic, 18)}<span>{e(name)}</span></li>'
 
+def nobreak(v):
+    if isinstance(v, str):
+        return v.replace("Port-de-Paix", "Port\u2011de\u2011Paix")
+    if isinstance(v, list):
+        return [nobreak(x) for x in v]
+    if isinstance(v, tuple):
+        return tuple(nobreak(x) for x in v)
+    return v
+
 def page(c):
+    c = {k: (v if k in ("title", "desc") else nobreak(v)) for k, v in c.items()}
     canon = SITE + ("/" if c["url"] == "/" else c["url"])
     person = {
         "@context": "https://schema.org", "@type": "Person", "name": "Fritz", "alternateName": "DsPrimis",
