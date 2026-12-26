@@ -5,152 +5,184 @@ SITE = "https://dsprimis.tech"
 WA = "https://wa.me/50955489775"
 PHONE = "+509 5548 9775"
 
+SOCIAL = [
+    ("WhatsApp", PHONE, WA, "whatsapp", "#25D366"),
+    ("Telegram", "@dsprimis", "https://t.me/dsprimis", "telegram", "#26A5E4"),
+    ("TikTok", "@dsprimis0", "https://www.tiktok.com/@dsprimis0", "tiktok", "#FE2C55"),
+    ("YouTube", "@dsprimis", "https://www.youtube.com/@dsprimis", "youtube", "#FF0000"),
+    ("GitHub", "@DEVPRIMIS", "https://github.com/DEVPRIMIS", "github", "var(--fg)"),
+]
+
+TECH = {
+    "TypeScript": ("typescript", "#3178C6"), "JavaScript": ("javascript", "#F7DF1E"), "Python": ("python", "#3776AB"), "PHP": ("php", "#777BB4"),
+    "React": ("react", "#61DAFB"), "Next.js": ("nextdotjs", "var(--fg)"), "Tailwind CSS": ("tailwindcss", "#06B6D4"), "HTML": ("html5", "#E34F26"), "CSS": ("css", "#663399"),
+    "Node.js": ("nodedotjs", "#5FA04E"), "PostgreSQL": ("postgresql", "#4169E1"), "Redis": ("redis", "#FF4438"),
+    "Linux": ("linux", "#FCC624"), "nginx": ("nginx", "#009639"), "Vercel": ("vercel", "var(--fg)"), "Git": ("git", "#F05032"), "GitHub": ("github", "var(--fg)"),
+    "Stripe": ("stripe", "#635BFF"), "Cloudflare": ("cloudflare", "#F38020"), "Resend": ("resend", "var(--fg)"),
+}
+MARQUEE = ["TypeScript", "Next.js", "React", "Node.js", "PostgreSQL", "Redis", "Tailwind CSS", "Python", "PHP", "Linux", "nginx", "Stripe", "Cloudflare", "Vercel", "Git"]
+
 C = {
 "en": {
   "lang": "en", "url": "/", "other": "/fr", "other_label": "FR", "other_name": "Français", "other_lang": "fr",
-  "title": "Fritz (DsPrimis), full-stack developer in Haiti",
-  "desc": "Fritz, also known as DsPrimis, is a self-taught full-stack developer from Port-de-Paix, Haiti. Builder of WhaRise and co-founder of Syrix Vision Company.",
+  "title": "DsPrimis (Fritz), full-stack developer in Haiti",
+  "desc": "Fritz, known as DsPrimis, is a self-taught full-stack developer from Port-de-Paix, Haiti. Creator of WhaRise and co-founder of Syrix Vision Company.",
   "skip": "Skip to content", "menu": "Menu", "close": "Close",
-  "nav": [("about", "About"), ("work", "Work"), ("path", "Path"), ("tools", "Tools"), ("syrix", "Syrix"), ("contact", "Contact")],
-  "theme": "Switch between light and dark",
+  "nav": [("services", "Services", "i-web"), ("work", "Work", "i-work"), ("process", "Process", "i-steps"), ("about", "About", "i-user"), ("tools", "Stack", "i-tools"), ("contact", "Contact", "i-chat")],
+  "theme": "Switch between light and dark", "theme_short": "Theme",
+  "search": "Search", "search_ph": "Go to a section or a link…", "search_empty": "Nothing found", "search_hint": "to open",
+  "go_section": "Section", "go_link": "Link", "go_action": "Action", "lang_action": "Version française",
   "status": "Available for freelance work",
   "role": "Full-stack developer in Port-de-Paix, Haiti",
-  "lead": "I’m Fritz. I’ve been writing code since 2024, self-taught. I design, build and run my own web products, from the database to the interface. The first one, WhaRise, is live.",
-  "logo_alt": "DsPrimis logo",
+  "lead": "I’m Fritz. I’ve been coding since 2024 and taught myself, one project at a time. Today I build complete web applications, from the server to the interface. My first product, WhaRise, is live.",
   "cta1": "See my work", "cta2": "Message me on WhatsApp",
-  "clock": "Local time",
-  "stats": [(2024, "Writing code since", 2000), (14, "Languages on WhaRise", 0), (3, "Backup email providers", 0), (2, "Products in development", 0)],
-  "about_t": "About",
-  "about_d": "Who I am and how I work.",
-  "about": [
-    "I started programming in 2024, on my own, with the documentation and real projects. I learned by putting things online and fixing what broke.",
-    "I build for the conditions of Haiti first: slow or unstable connections, entry-level phones, and many users sharing the same mobile network. My products stay fast and reliable in those conditions.",
+  "logo_alt": "DsPrimis logo",
+  "facts": [("Based in", "Port-de-Paix, Haiti"), ("Coding since", "2024"), ("Live product", "WhaRise")],
+  "services_t": "Services", "services_d": "What I can build for you.",
+  "services": [
+    ("i-web", "Websites", "Fast, bilingual business sites and landing pages that are easy to update."),
+    ("i-app", "Web applications", "Customer areas, dashboards and internal tools, with accounts and roles."),
+    ("i-pay", "Payments", "Card payments with Stripe, subscriptions, credits and refunds."),
+    ("i-api", "APIs and automation", "Documented APIs, connections between services and scheduled tasks."),
   ],
-  "info": [("Name", "Fritz"), ("Alias", "DsPrimis"), ("Based in", "Port-de-Paix, Haiti"), ("Coding since", "2024"), ("Company", "Syrix Vision Company")],
-  "work_t": "Work",
-  "work_d": "One product live, two in development.",
+  "work_t": "Work", "work_d": "One product live, two in development.",
   "wr_status": "Live", "wr_visit": "Visit wharise.site",
-  "wr_lead": "A platform for WhatsApp Channel owners who want their channel to grow: followers, post reactions, poll votes and automatic reactions on every new post. Customers pay with tokens or a monthly plan, and developers can use the public API.",
-  "wr_role_t": "My role", "wr_role": "Everything, alone: product, interface design, front end, back end, payments, emails, infrastructure and support.",
+  "wr_lead": "WhaRise helps WhatsApp Channel owners grow their channel: followers, post reactions, poll votes and automatic reactions on every new post. Customers pay with tokens or a monthly plan, and developers get an API.",
+  "wr_role_t": "My role", "wr_role": "I built it alone: product, design, front end, back end, payments, emails, server and support.",
   "wr_alt_desk": "WhaRise home page on a desktop screen", "wr_alt_mob": "WhaRise home page on a phone",
   "spec_t": "Project sheet",
-  "spec": [("Stack", "Next.js 14, TypeScript, Tailwind CSS, PostgreSQL, Redis"), ("Payments", "Stripe, with Haitian mobile money in progress"), ("Languages", "14, including Arabic written right to left"), ("Hosting", "Linux server with nginx and systemd"), ("Status", "Live since 2026")],
-  "hard_t": "What took the most work",
+  "spec": [("Stack", "Next.js 14, TypeScript, Tailwind CSS, PostgreSQL, Redis"), ("Payments", "Stripe, Haitian mobile money coming soon"), ("Languages", "14, including Arabic (right to left)"), ("Hosting", "Linux server (VPS)"), ("Status", "Live since 2026")],
+  "hard_t": "Technical challenges",
   "hard": [
-    ("Proving every delivery", "A confirmation from WhatsApp doesn’t prove that a reaction was counted. WhaRise reads the real counter before and after each delivery, and refunds automatically whatever didn’t arrive."),
-    ("Stopping abuse without hurting real users", "Free welcome tokens attract fake accounts. I added disposable email blocking, one welcome bonus per device, a sign-up limit per network sized for Haitian mobile networks, and a risk score reviewed from an admin dashboard."),
-    ("Fourteen languages", "Every screen, every email and the API documentation exist in 14 languages, including Arabic, Hindi, Chinese and Japanese."),
-    ("Emails that always leave", "Account and payment emails go through three providers in turn, so one provider going down never blocks a sign-up."),
+    ("Proving every delivery", "WhaRise compares the counter before and after each order. Whatever didn’t arrive is refunded automatically."),
+    ("Protecting the platform", "Free bonuses attract fake accounts. I built a protection layer that catches them without blocking real customers."),
+    ("Fourteen languages", "Every screen, every email and the API documentation are translated, including Arabic, which reads right to left."),
+    ("A public API", "Developers can place orders from their own code, with an API key and full documentation."),
   ],
   "wr_note": "WhaRise is an independent service, not affiliated with WhatsApp or Meta.",
   "next_t": "In development",
   "next": [("Two new products", "I’ll present them here as soon as they’re live.")],
   "next_badge": "Building",
-  "path_t": "Path",
-  "path_d": "From my first lines of code to today.",
-  "path": [
-    ("2024", "First lines of code", "Self-taught, starting with JavaScript and Node.js, then Python and PHP."),
-    ("2025", "Learning by building", "Small tools, automations and websites, each one a little more serious than the last."),
-    ("2026", "Co-founded Syrix Vision Company", "A community of developers and digital creators, started with InconnuBoy."),
-    ("2026", "Launched WhaRise", "My first complete product in production, built and run on my own."),
-    ("Now", "Building what comes next", "Two products in development, and open to freelance work."),
+  "process_t": "Process", "process_d": "Four steps, from the first message to launch.",
+  "process": [
+    ("Talk", "We discuss your project on WhatsApp. Then I send you a clear plan, a timeline and a price."),
+    ("Design", "I show you the screens before writing code, so we agree on them together."),
+    ("Build", "I build it, test it on phones and computers, and show you the progress."),
+    ("Launch", "I put it online and stay available for fixes and new features."),
   ],
-  "tools_t": "Tools",
-  "tools_lead": "The tools behind WhaRise and the work I take on.",
-  "tools": [("Languages", ["TypeScript", "JavaScript", "Python", "PHP"]), ("Front end", ["React", "Next.js", "Tailwind CSS", "HTML", "CSS"]), ("Back end", ["Node.js", "PostgreSQL", "Redis", "REST APIs"]), ("Infrastructure", ["Linux", "nginx", "systemd", "Vercel", "Git", "GitHub"]), ("Services", ["Stripe", "Cloudflare", "Resend"])],
-  "syrix_t": "Syrix",
-  "syrix_d": "The developer community I co-founded.",
+  "about_t": "About", "about_d": "My path since 2024.",
+  "about": [
+    "I started in 2024, on my own, with the documentation and a lot of practice. I learned by putting projects online and fixing what didn’t work.",
+    "I work from Haiti, and it shows in what I build: my sites stay fast on slow connections and work well on small phones.",
+  ],
+  "path": [
+    ("2024", "First lines of code", "JavaScript and Node.js first, then Python and PHP."),
+    ("2025", "Learning by building", "Small tools, automations and websites, each a little more serious than the last."),
+    ("2026", "Co-founded Syrix Vision Company", "A community of developers and digital creators, started with InconnuBoy."),
+    ("2026", "Launched WhaRise", "My first complete product in production."),
+    ("Now", "What comes next", "Two products in development, and open to freelance work."),
+  ],
+  "tools_t": "Stack", "tools_d": "The tools behind WhaRise and my client work.",
+  "tools": [("Languages", ["TypeScript", "JavaScript", "Python", "PHP"]), ("Front end", ["React", "Next.js", "Tailwind CSS", "HTML", "CSS"]), ("Back end", ["Node.js", "PostgreSQL", "Redis"]), ("Infrastructure and services", ["Linux", "nginx", "Vercel", "Git", "GitHub", "Stripe", "Cloudflare", "Resend"])],
   "syrix_role": "Co-founder",
   "syrix_h": "Syrix Vision Company",
-  "syrix": "I co-founded Syrix Vision Company with InconnuBoy. It’s a small, selective community of about fifteen developers and digital creators working across web, mobile, AI, security and cloud. We build the tools we wish existed, then share them.",
-  "syrix_links": [("syrix-vision.xyz", "https://syrix-vision.xyz"), ("GitHub", "https://github.com/SYRIX-COMPANY"), ("Instagram", "https://www.instagram.com/syrixcompany"), ("syrixcompany@gmail.com", "mailto:syrixcompany@gmail.com")],
-  "contact_t": "Contact",
-  "contact_d": "For freelance work or a collaboration. WhatsApp is the fastest way to reach me.",
+  "syrix": "I co-founded Syrix Vision Company with InconnuBoy. It’s a small, selective community of about fifteen developers and digital creators working on web, mobile, AI, security and cloud. We build tools we need, then share them.",
+  "syrix_links": [("syrix-vision.xyz", "https://syrix-vision.xyz", ""), ("GitHub", "https://github.com/SYRIX-COMPANY", "github"), ("Instagram", "https://www.instagram.com/syrixcompany", "instagram"), ("syrixcompany@gmail.com", "mailto:syrixcompany@gmail.com", "")],
+  "contact_t": "Contact", "contact_d": "For freelance work or a collaboration. WhatsApp is the fastest way to reach me.",
   "copy": "Copy number", "copied": "Copied",
-  "links": [("WhatsApp", PHONE, WA), ("Telegram", "@dsprimis", "https://t.me/dsprimis"), ("GitHub", "@DEVPRIMIS", "https://github.com/DEVPRIMIS"), ("YouTube", "@dsprimis", "https://www.youtube.com/@dsprimis")],
-  "foot": "Fritz (DsPrimis). Designed and built by hand in Port-de-Paix.",
+  "now": "In Port-de-Paix it’s", "day": "Daytime here", "night": "Night here, I’ll reply in the morning",
+  "follow": "Find me on",
+  "foot": "Fritz (DsPrimis). Designed and built in Port-de-Paix.",
   "totop": "Back to top",
 },
 "fr": {
   "lang": "fr", "url": "/fr", "other": "/", "other_label": "EN", "other_name": "English", "other_lang": "en",
-  "title": "Fritz (DsPrimis), développeur full-stack en Haïti",
+  "title": "DsPrimis (Fritz), développeur full-stack en Haïti",
   "desc": "Fritz, alias DsPrimis, est un développeur full-stack autodidacte de Port-de-Paix, en Haïti. Créateur de WhaRise et cofondateur de Syrix Vision Company.",
   "skip": "Aller au contenu", "menu": "Menu", "close": "Fermer",
-  "nav": [("about", "À propos"), ("work", "Projets"), ("path", "Parcours"), ("tools", "Outils"), ("syrix", "Syrix"), ("contact", "Contact")],
-  "theme": "Passer du mode clair au mode sombre",
+  "nav": [("services", "Services", "i-web"), ("work", "Projets", "i-work"), ("process", "Méthode", "i-steps"), ("about", "Parcours", "i-user"), ("tools", "Stack", "i-tools"), ("contact", "Contact", "i-chat")],
+  "theme": "Passer du mode clair au mode sombre", "theme_short": "Thème",
+  "search": "Rechercher", "search_ph": "Aller à une section ou un lien…", "search_empty": "Aucun résultat", "search_hint": "pour ouvrir",
+  "go_section": "Section", "go_link": "Lien", "go_action": "Action", "lang_action": "English version",
   "status": "Disponible pour des missions freelance",
   "role": "Développeur full-stack à Port-de-Paix, Haïti",
-  "lead": "Je m’appelle Fritz. J’écris du code depuis 2024, en autodidacte. Je conçois, développe et fais tourner mes propres produits web, de la base de données à l’interface. Le premier, WhaRise, est en ligne.",
-  "logo_alt": "Logo de DsPrimis",
+  "lead": "Je m’appelle Fritz. Je code depuis 2024 et j’ai appris seul, projet après projet. Aujourd’hui, je crée des applications web complètes, du serveur à l’interface. Mon premier produit, WhaRise, est en ligne.",
   "cta1": "Voir mes projets", "cta2": "M’écrire sur WhatsApp",
-  "clock": "Heure locale",
-  "stats": [(2024, "J’écris du code depuis", 2000), (14, "Langues sur WhaRise", 0), (3, "Fournisseurs d’e-mail en secours", 0), (2, "Produits en développement", 0)],
-  "about_t": "À propos",
-  "about_d": "Qui je suis et comment je travaille.",
-  "about": [
-    "J’ai commencé à programmer en 2024, seul, avec la documentation et de vrais projets. J’ai appris en mettant des choses en ligne et en réparant ce qui cassait.",
-    "Je construis d’abord pour les conditions d’Haïti : connexions lentes ou instables, téléphones d’entrée de gamme, et beaucoup d’utilisateurs sur le même réseau mobile. Mes produits restent rapides et fiables dans ces conditions.",
+  "logo_alt": "Logo de DsPrimis",
+  "facts": [("Basé à", "Port-de-Paix, Haïti"), ("Développeur depuis", "2024"), ("Produit en ligne", "WhaRise")],
+  "services_t": "Services", "services_d": "Ce que je peux construire pour vous.",
+  "services": [
+    ("i-web", "Sites web", "Sites vitrines et pages de vente rapides, bilingues et faciles à mettre à jour."),
+    ("i-app", "Applications web", "Espaces clients, tableaux de bord et outils internes, avec comptes et rôles."),
+    ("i-pay", "Paiements", "Paiement par carte avec Stripe, abonnements, crédits et remboursements."),
+    ("i-api", "API et automatisations", "API documentées, connexions entre services et tâches programmées."),
   ],
-  "info": [("Nom", "Fritz"), ("Alias", "DsPrimis"), ("Basé à", "Port-de-Paix, Haïti"), ("Développeur depuis", "2024"), ("Entreprise", "Syrix Vision Company")],
-  "work_t": "Projets",
-  "work_d": "Un produit en ligne, deux en développement.",
+  "work_t": "Projets", "work_d": "Un produit en ligne, deux en développement.",
   "wr_status": "En ligne", "wr_visit": "Visiter wharise.site",
-  "wr_lead": "Une plateforme pour les propriétaires de chaînes WhatsApp qui veulent faire grandir leur chaîne : abonnés, réactions sur les publications, votes de sondage et réactions automatiques sur chaque nouvelle publication. Les clients paient avec des tokens ou un abonnement mensuel, et les développeurs peuvent utiliser l’API publique.",
-  "wr_role_t": "Mon rôle", "wr_role": "Tout, seul : produit, design de l’interface, front-end, back-end, paiements, e-mails, infrastructure et support.",
+  "wr_lead": "WhaRise aide les propriétaires de chaînes WhatsApp à faire grandir leur chaîne : abonnés, réactions, votes de sondage et réactions automatiques sur chaque nouvelle publication. On paie avec des tokens ou un abonnement, et les développeurs ont accès à une API.",
+  "wr_role_t": "Mon rôle", "wr_role": "Je l’ai construit seul : produit, design, front-end, back-end, paiements, e-mails, serveur et support.",
   "wr_alt_desk": "Page d’accueil de WhaRise sur un écran d’ordinateur", "wr_alt_mob": "Page d’accueil de WhaRise sur un téléphone",
   "spec_t": "Fiche du projet",
-  "spec": [("Technologies", "Next.js 14, TypeScript, Tailwind CSS, PostgreSQL, Redis"), ("Paiements", "Stripe, et paiement mobile haïtien en cours d’intégration"), ("Langues", "14, dont l’arabe écrit de droite à gauche"), ("Hébergement", "Serveur Linux avec nginx et systemd"), ("Statut", "En ligne depuis 2026")],
-  "hard_t": "Ce qui m’a demandé le plus de travail",
+  "spec": [("Technologies", "Next.js 14, TypeScript, Tailwind CSS, PostgreSQL, Redis"), ("Paiements", "Stripe, paiement mobile haïtien bientôt"), ("Langues", "14, dont l’arabe (droite à gauche)"), ("Hébergement", "Serveur Linux (VPS)"), ("Statut", "En ligne depuis 2026")],
+  "hard_t": "Défis techniques",
   "hard": [
-    ("Prouver chaque livraison", "Une confirmation de WhatsApp ne prouve pas qu’une réaction a été comptée. WhaRise lit le vrai compteur avant et après chaque livraison, et rembourse automatiquement ce qui n’est pas arrivé."),
-    ("Bloquer les abus sans gêner les vrais utilisateurs", "Les tokens de bienvenue gratuits attirent les faux comptes. J’ai ajouté le blocage des e-mails jetables, un seul bonus de bienvenue par appareil, une limite d’inscriptions par réseau adaptée aux réseaux mobiles haïtiens, et un score de risque vérifié depuis un tableau de bord d’administration."),
-    ("Quatorze langues", "Chaque écran, chaque e-mail et la documentation de l’API existent en 14 langues, dont l’arabe, le hindi, le chinois et le japonais."),
-    ("Des e-mails qui partent toujours", "Les e-mails de compte et de paiement passent par trois fournisseurs à tour de rôle : la panne de l’un d’eux ne bloque jamais une inscription."),
+    ("Prouver chaque livraison", "WhaRise compare le compteur avant et après chaque commande. Ce qui n’est pas arrivé est remboursé automatiquement."),
+    ("Protéger la plateforme", "Les bonus gratuits attirent les faux comptes. J’ai mis en place une protection qui les repère sans bloquer les vrais clients."),
+    ("Quatorze langues", "Chaque écran, chaque e-mail et la documentation de l’API sont traduits, y compris l’arabe, qui se lit de droite à gauche."),
+    ("Une API publique", "Les développeurs peuvent passer des commandes depuis leur propre code, avec une clé API et une documentation complète."),
   ],
   "wr_note": "WhaRise est un service indépendant, non affilié à WhatsApp ni à Meta.",
   "next_t": "En développement",
-  "next": [("Deux nouveaux produits", "Je les présenterai ici dès leur mise en ligne.")],
+  "next": [("Deux nouveaux produits", "Je les présenterai ici dès leur sortie.")],
   "next_badge": "En cours",
-  "path_t": "Parcours",
-  "path_d": "De mes premières lignes de code à aujourd’hui.",
+  "process_t": "Méthode", "process_d": "Quatre étapes, du premier message à la mise en ligne.",
+  "process": [
+    ("Échange", "On parle de votre projet sur WhatsApp. Je vous envoie ensuite un plan clair, un délai et un prix."),
+    ("Maquette", "Je vous montre les écrans avant d’écrire le code, pour les valider ensemble."),
+    ("Développement", "Je construis, je teste sur téléphone et sur ordinateur, et je vous montre l’avancement."),
+    ("Mise en ligne", "Je mets le projet en ligne et je reste disponible pour les corrections et les évolutions."),
+  ],
+  "about_t": "Parcours", "about_d": "Mon chemin depuis 2024.",
+  "about": [
+    "J’ai commencé en 2024, seul, avec la documentation et beaucoup de pratique. J’ai appris en mettant des projets en ligne et en corrigeant ce qui ne marchait pas.",
+    "Je travaille depuis Haïti, et ça se voit dans ce que je construis : mes sites restent rapides sur une connexion lente et marchent bien sur les petits téléphones.",
+  ],
   "path": [
-    ("2024", "Mes premières lignes de code", "En autodidacte, d’abord avec JavaScript et Node.js, puis Python et PHP."),
+    ("2024", "Mes premières lignes de code", "D’abord JavaScript et Node.js, puis Python et PHP."),
     ("2025", "Apprendre en construisant", "De petits outils, des automatisations et des sites web, chacun un peu plus sérieux que le précédent."),
     ("2026", "Cofondateur de Syrix Vision Company", "Une communauté de développeurs et de créateurs numériques, lancée avec InconnuBoy."),
-    ("2026", "Lancement de WhaRise", "Mon premier produit complet en production, développé et géré seul."),
-    ("Aujourd’hui", "Construire la suite", "Deux produits en développement, et disponible pour des missions freelance."),
+    ("2026", "Lancement de WhaRise", "Mon premier produit complet en production."),
+    ("Aujourd’hui", "La suite", "Deux produits en développement, et disponible pour des missions freelance."),
   ],
-  "tools_t": "Outils",
-  "tools_lead": "Les outils derrière WhaRise et les projets que j’accepte.",
-  "tools": [("Langages", ["TypeScript", "JavaScript", "Python", "PHP"]), ("Front-end", ["React", "Next.js", "Tailwind CSS", "HTML", "CSS"]), ("Back-end", ["Node.js", "PostgreSQL", "Redis", "API REST"]), ("Infrastructure", ["Linux", "nginx", "systemd", "Vercel", "Git", "GitHub"]), ("Services", ["Stripe", "Cloudflare", "Resend"])],
-  "syrix_t": "Syrix",
-  "syrix_d": "La communauté de développeurs que j’ai cofondée.",
+  "tools_t": "Stack", "tools_d": "Les outils derrière WhaRise et mes projets clients.",
+  "tools": [("Langages", ["TypeScript", "JavaScript", "Python", "PHP"]), ("Front-end", ["React", "Next.js", "Tailwind CSS", "HTML", "CSS"]), ("Back-end", ["Node.js", "PostgreSQL", "Redis"]), ("Infrastructure et services", ["Linux", "nginx", "Vercel", "Git", "GitHub", "Stripe", "Cloudflare", "Resend"])],
   "syrix_role": "Cofondateur",
   "syrix_h": "Syrix Vision Company",
-  "syrix": "J’ai cofondé Syrix Vision Company avec InconnuBoy. C’est une petite communauté sélective d’une quinzaine de développeurs et de créateurs numériques, qui travaillent sur le web, le mobile, l’IA, la sécurité et le cloud. Nous créons les outils que nous aimerions avoir, puis nous les partageons.",
-  "syrix_links": [("syrix-vision.xyz", "https://syrix-vision.xyz"), ("GitHub", "https://github.com/SYRIX-COMPANY"), ("Instagram", "https://www.instagram.com/syrixcompany"), ("syrixcompany@gmail.com", "mailto:syrixcompany@gmail.com")],
-  "contact_t": "Contact",
-  "contact_d": "Pour une mission freelance ou une collaboration. WhatsApp est le moyen le plus rapide de me joindre.",
+  "syrix": "J’ai cofondé Syrix Vision Company avec InconnuBoy. C’est une petite communauté sélective d’une quinzaine de développeurs et de créateurs numériques, qui travaillent sur le web, le mobile, l’IA, la sécurité et le cloud. Nous créons les outils dont nous avons besoin, puis nous les partageons.",
+  "syrix_links": [("syrix-vision.xyz", "https://syrix-vision.xyz", ""), ("GitHub", "https://github.com/SYRIX-COMPANY", "github"), ("Instagram", "https://www.instagram.com/syrixcompany", "instagram"), ("syrixcompany@gmail.com", "mailto:syrixcompany@gmail.com", "")],
+  "contact_t": "Contact", "contact_d": "Pour une mission freelance ou une collaboration. Le plus rapide, c’est WhatsApp.",
   "copy": "Copier le numéro", "copied": "Copié",
-  "links": [("WhatsApp", PHONE, WA), ("Telegram", "@dsprimis", "https://t.me/dsprimis"), ("GitHub", "@DEVPRIMIS", "https://github.com/DEVPRIMIS"), ("YouTube", "@dsprimis", "https://www.youtube.com/@dsprimis")],
-  "foot": "Fritz (DsPrimis). Conçu et développé à la main à Port-de-Paix.",
+  "now": "À Port-de-Paix, il est", "day": "En journée ici", "night": "C’est la nuit ici, je réponds le matin",
+  "follow": "Me suivre",
+  "foot": "Fritz (DsPrimis). Conçu et développé à Port-de-Paix.",
   "totop": "Haut de page",
 },
 }
-
-
-STACK = ["TypeScript", "Next.js", "React", "Node.js", "PostgreSQL", "Redis", "Tailwind CSS", "Python", "PHP", "Linux", "nginx", "Stripe", "Cloudflare", "Vercel", "Git"]
 
 e = html.escape
 
 def ext(url):
     return ' target="_blank" rel="noopener"' if url.startswith("http") else ""
 
-def head(id_, title, desc):
-    d = f'<p>{e(desc)}</p>' if desc else ""
-    return f'<header class="sec-head" data-reveal><h2 id="{id_}-t">{e(title)}</h2>{d}</header>'
+def icon(name, size=20, cls="ic"):
+    return f'<svg class="{cls}" width="{size}" height="{size}" aria-hidden="true"><use href="/assets/icons.svg#{name}"/></svg>'
 
-ARROW = '<svg class="go" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>'
+def head(id_, title, desc):
+    return f'<header class="sec-head" data-reveal><h2 id="{id_}-t">{e(title)}</h2><p>{e(desc)}</p></header>'
+
+def tech_chip(name):
+    ic, col = TECH[name]
+    return f'<li style="--c:{col}">{icon(ic, 18)}<span>{e(name)}</span></li>'
 
 def page(c):
     canon = SITE + ("/" if c["url"] == "/" else c["url"])
@@ -158,18 +190,18 @@ def page(c):
         "@context": "https://schema.org", "@type": "Person", "name": "Fritz", "alternateName": "DsPrimis",
         "jobTitle": "Full-stack developer", "url": SITE + "/", "image": SITE + "/assets/logo.webp",
         "address": {"@type": "PostalAddress", "addressLocality": "Port-de-Paix", "addressCountry": "HT"},
-        "sameAs": ["https://github.com/DEVPRIMIS", "https://www.youtube.com/@dsprimis", "https://t.me/dsprimis"],
+        "sameAs": [u for _, _, u, _, _ in SOCIAL if "wa.me" not in u],
         "worksFor": {"@type": "Organization", "name": "Syrix Vision Company", "url": "https://syrix-vision.xyz"},
     }
-    nav = "".join(f'<li><a href="#{i}" data-nav="{i}">{e(l)}</a></li>' for i, l in c["nav"])
-    mnav = "".join(f'<li style="--i:{k}"><a href="#{i}">{e(l)}</a></li>' for k, (i, l) in enumerate(c["nav"]))
+    nav = "".join(f'<li><a href="#{i}" data-nav="{i}">{e(l)}</a></li>' for i, l, _ in c["nav"])
+    mnav = "".join(f'<li style="--i:{k}"><a href="#{i}">{icon(ic, 18)}<span>{e(l)}</span></a></li>' for k, (i, l, ic) in enumerate(c["nav"]))
+    socials_small = "".join(f'<a href="{e(u)}"{ext(u)} aria-label="{e(n)}" title="{e(n)}" style="--c:{col}">{icon(ic, 18)}</a>' for n, _, u, ic, col in SOCIAL)
     letters = "".join(f'<span style="--i:{k}">{e(ch)}</span>' for k, ch in enumerate("DsPrimis"))
-    stats = "".join(
-        f'<div class="stat card" data-reveal style="--d:{k}"><dt>{e(l)}</dt><dd><span data-count="{v}" data-from="{f}">{v}</span></dd></div>'
-        for k, (v, l, f) in enumerate(c["stats"]))
-    marquee = "".join(f"<li>{e(t)}</li>" for t in STACK)
-    about = "".join(f'<p>{e(p)}</p>' for p in c["about"])
-    info = "".join(f'<div><dt>{e(a)}</dt><dd>{e(b)}</dd></div>' for a, b in c["info"])
+    facts = "".join(f'<div><dt>{e(a)}</dt><dd>{e(b)}</dd></div>' for a, b in c["facts"])
+    marquee = "".join(f'<li>{icon(TECH[t][0], 20)}{e(t)}</li>' for t in MARQUEE)
+    services = "".join(
+        f'<article class="svc card" data-reveal style="--d:{k}"><span class="svc-ic">{icon(ic, 22)}</span><h3>{e(t)}</h3><p>{e(d)}</p></article>'
+        for k, (ic, t, d) in enumerate(c["services"]))
     spec = "".join(f'<div><dt>{e(a)}</dt><dd>{e(b)}</dd></div>' for a, b in c["spec"])
     hard = "".join(
         f'<li class="acc{" open" if k == 0 else ""}"><h4><button type="button" aria-expanded="{"true" if k == 0 else "false"}" aria-controls="hard-{k}" id="hard-b{k}">'
@@ -177,19 +209,27 @@ def page(c):
         f'<div class="acc-p" id="hard-{k}" role="region" aria-labelledby="hard-b{k}"><div><p>{e(p)}</p></div></div></li>'
         for k, (h, p) in enumerate(c["hard"]))
     nxt = "".join(
-        f'<article class="soon card" data-reveal style="--d:{k}"><div class="soon-top"><h4>{e(t)}</h4><span class="badge"><i aria-hidden="true"></i>{e(c["next_badge"])}</span></div>'
-        f'<p>{e(d)}</p></article>'
-        for k, (t, d) in enumerate(c["next"]))
+        f'<article class="soon card" data-reveal><div><h4>{e(t)}</h4><p>{e(d)}</p></div><span class="badge"><i aria-hidden="true"></i>{e(c["next_badge"])}</span></article>'
+        for t, d in c["next"])
+    process = "".join(
+        f'<li class="step card" data-reveal style="--d:{k}"><span class="step-n">{k + 1:02d}</span><h3>{e(t)}</h3><p>{e(d)}</p></li>'
+        for k, (t, d) in enumerate(c["process"]))
+    about = "".join(f'<p>{e(p)}</p>' for p in c["about"])
     path = "".join(
         f'<li data-step><span class="node" aria-hidden="true"></span><div><span class="year">{e(y)}</span><h3>{e(h)}</h3><p>{e(p)}</p></div></li>'
         for y, h, p in c["path"])
     tools = "".join(
-        f'<div class="tgroup card" data-reveal style="--d:{k}"><h3>{e(g)}</h3><ul>' + "".join(f"<li>{e(t)}</li>" for t in items) + "</ul></div>"
+        f'<div class="tgroup card" data-reveal style="--d:{k}"><h3>{e(g)}</h3><ul>' + "".join(tech_chip(t) for t in items) + "</ul></div>"
         for k, (g, items) in enumerate(c["tools"]))
-    syl = "".join(f'<li><a href="{e(u)}"{ext(u)}>{e(l)}</a></li>' for l, u in c["syrix_links"])
+    syl = "".join(f'<li><a href="{e(u)}"{ext(u)}>{icon(ic, 16) if ic else ""}<span>{e(l)}</span></a></li>' for l, u, ic in c["syrix_links"])
     links = "".join(
-        f'<li><a href="{e(u)}"{ext(u)}><span class="via">{e(a)}</span><span class="handle">{e(v)}</span>{ARROW}</a></li>'
-        for a, v, u in c["links"] if a != "WhatsApp")
+        f'<li><a href="{e(u)}"{ext(u)} style="--c:{col}"><span class="brand">{icon(ic, 20)}</span><span class="lk"><span class="via">{e(n)}</span><span class="handle">{e(v)}</span></span>{icon("i-arrow", 18, "go")}</a></li>'
+        for n, v, u, ic, col in SOCIAL if ic != "whatsapp")
+
+    cmd = [{"t": l, "k": c["go_section"], "h": "#" + i, "i": ic} for i, l, ic in c["nav"]]
+    cmd += [{"t": "WhaRise", "k": c["go_link"], "h": "https://wharise.site", "i": "i-ext"}]
+    cmd += [{"t": n, "k": c["go_link"], "h": u, "i": ic} for n, _, u, ic, _ in SOCIAL]
+    cmd += [{"t": c["theme_short"], "k": c["go_action"], "a": "theme", "i": "i-moon"}, {"t": c["lang_action"], "k": c["go_action"], "h": c["other"], "lang": c["other_lang"], "i": "i-globe"}]
 
     redir = ('var l=localStorage.getItem("lang");if(l==="fr"||(!l&&/^fr\\b/i.test(navigator.language||"")))location.replace("/fr"+location.hash);' if c["lang"] == "en" else "")
     return f'''<!doctype html>
@@ -226,19 +266,29 @@ def page(c):
 <div class="progress" aria-hidden="true"><i></i></div>
 <header class="top">
   <div class="wrap top-in">
-    <a class="mark" href="#top" aria-label="DsPrimis"><img src="/assets/logo-mark.webp" width="36" height="36" alt=""><span>DsPrimis</span></a>
+    <a class="mark" href="#top" aria-label="DsPrimis"><img src="/assets/logo-mark.webp" width="34" height="34" alt=""><span>DsPrimis</span></a>
     <nav class="nav" aria-label="Sections"><ul>{nav}</ul><span class="nav-pill" aria-hidden="true"></span></nav>
     <div class="top-tools">
+      <button class="ibtn kbtn" type="button" data-cmd aria-label="{e(c["search"])}" title="{e(c["search"])}">{icon("i-search", 16)}<kbd>Ctrl K</kbd></button>
       <a class="ibtn lang" href="{c["other"]}" hreflang="{c["other_lang"]}" lang="{c["other_lang"]}" data-lang="{c["other_lang"]}" aria-label="{e(c["other_name"])}" title="{e(c["other_name"])}">{e(c["other_label"])}</a>
-      <button class="ibtn theme" type="button" aria-label="{e(c["theme"])}" title="{e(c["theme"])}"><svg width="17" height="17" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 3a9 9 0 1 0 0 18V3Z"/><circle cx="12" cy="12" r="8.25" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button>
-      <button class="ibtn burger" type="button" aria-expanded="false" aria-controls="mnav" aria-label="{e(c["menu"])}" data-open="{e(c["menu"])}" data-close="{e(c["close"])}"><i></i><i></i></button>
+      <button class="ibtn theme" type="button" data-theme-toggle aria-label="{e(c["theme"])}" title="{e(c["theme"])}">{icon("i-sun", 17, "ic sun")}{icon("i-moon", 17, "ic moon")}</button>
+      <button class="ibtn burger" type="button" aria-expanded="false" aria-controls="mnav" aria-label="{e(c["menu"])}" data-open="{e(c["menu"])}" data-close="{e(c["close"])}"><i></i><i></i><i></i></button>
+    </div>
+  </div>
+  <div class="mnav" id="mnav" hidden>
+    <div class="mnav-card">
+      <ul class="mnav-grid">{mnav}</ul>
+      <div class="mnav-foot">
+        <div class="socials">{socials_small}</div>
+        <div class="mnav-acts">
+          <a class="ibtn" href="{c["other"]}" hreflang="{c["other_lang"]}" lang="{c["other_lang"]}" data-lang="{c["other_lang"]}">{icon("i-globe", 16)}<span>{e(c["other_name"])}</span></a>
+          <button class="ibtn" type="button" data-theme-toggle aria-label="{e(c["theme"])}">{icon("i-sun", 16, "ic sun")}{icon("i-moon", 16, "ic moon")}<span>{e(c["theme_short"])}</span></button>
+        </div>
+      </div>
     </div>
   </div>
 </header>
-<div class="mnav" id="mnav" hidden>
-  <ul>{mnav}</ul>
-  <a class="mnav-lang" href="{c["other"]}" hreflang="{c["other_lang"]}" lang="{c["other_lang"]}" data-lang="{c["other_lang"]}">{e(c["other_name"])}</a>
-</div>
+<div class="scrim" hidden></div>
 <main id="main">
   <section class="hero" id="top" aria-labelledby="hero-t">
     <div class="hero-bg" aria-hidden="true"></div>
@@ -247,27 +297,24 @@ def page(c):
         <p class="pill" data-hero="0"><span class="pulse" aria-hidden="true"></span>{e(c["status"])}</p>
         <h1 id="hero-t"><span class="name" aria-label="DsPrimis"><span aria-hidden="true">{letters}</span></span><span class="role" data-hero="2">{e(c["role"])}</span></h1>
         <p class="lead" data-hero="3">{e(c["lead"])}</p>
-        <p class="actions" data-hero="4"><a class="btn" href="#work" data-magnet><span>{e(c["cta1"])}</span></a><a class="btn btn-2" href="{WA}" target="_blank" rel="noopener" data-magnet><span>{e(c["cta2"])}</span></a></p>
+        <p class="actions" data-hero="4"><a class="btn" href="#work" data-magnet><span>{e(c["cta1"])}</span></a><a class="btn btn-2" href="{WA}" target="_blank" rel="noopener" data-magnet>{icon("whatsapp", 17, "ic wa")}<span>{e(c["cta2"])}</span></a></p>
+        <div class="hero-social" data-hero="4"><span>{e(c["follow"])}</span><div class="socials">{socials_small}</div></div>
       </div>
       <div class="hero-logo" data-hero="2">
         <div class="logo-card" data-tilt>
           <img src="/assets/logo.webp" width="640" height="640" alt="{e(c["logo_alt"])}" fetchpriority="high">
           <span class="shine" aria-hidden="true"></span>
         </div>
-        <p class="clock card"><span>{e(c["clock"])}, Port-de-Paix</span><strong data-time>--:--</strong></p>
+        <dl class="facts card">{facts}</dl>
       </div>
     </div>
-    <div class="wrap"><dl class="stats">{stats}</dl></div>
   </section>
 
   <div class="marquee" aria-hidden="true"><ul>{marquee}</ul><ul>{marquee}</ul></div>
 
-  <section class="sec wrap" id="about" aria-labelledby="about-t">
-    {head("about", c["about_t"], c["about_d"])}
-    <div class="about">
-      <div class="card about-txt" data-reveal>{about}</div>
-      <dl class="card info" data-reveal style="--d:1">{info}</dl>
-    </div>
+  <section class="sec wrap" id="services" aria-labelledby="services-t">
+    {head("services", c["services_t"], c["services_d"])}
+    <div class="svc-grid" data-spot>{services}</div>
   </section>
 
   <section class="sec wrap" id="work" aria-labelledby="work-t">
@@ -290,41 +337,45 @@ def page(c):
         <section aria-labelledby="spec-t"><h4 id="spec-t" class="sub">{e(c["spec_t"])}</h4><dl class="sheet">{spec}</dl></section>
         <section aria-labelledby="hard-t"><h4 id="hard-t" class="sub">{e(c["hard_t"])}</h4><ul class="accs">{hard}</ul></section>
       </div>
-      <div class="project-foot"><p class="note">{e(c["wr_note"])}</p><a class="btn" href="https://wharise.site" target="_blank" rel="noopener" data-magnet><span>{e(c["wr_visit"])}</span></a></div>
+      <div class="project-foot"><p class="note">{e(c["wr_note"])}</p><a class="btn" href="https://wharise.site" target="_blank" rel="noopener" data-magnet><span>{e(c["wr_visit"])}</span>{icon("i-ext", 16, "ic")}</a></div>
     </article>
     <h3 class="sub next-t" data-reveal>{e(c["next_t"])}</h3>
-    <div class="soon-grid">{nxt}</div>
+    {nxt}
   </section>
 
-  <section class="sec wrap" id="path" aria-labelledby="path-t">
-    {head("path", c["path_t"], c["path_d"])}
-    <div class="card"><ol class="timeline" data-timeline>{path}</ol></div>
+  <section class="sec wrap" id="process" aria-labelledby="process-t">
+    {head("process", c["process_t"], c["process_d"])}
+    <ol class="steps" data-steps>{process}</ol>
+  </section>
+
+  <section class="sec wrap" id="about" aria-labelledby="about-t">
+    {head("about", c["about_t"], c["about_d"])}
+    <div class="about">
+      <div class="about-side">
+        <div class="card about-txt" data-reveal>{about}</div>
+        <div class="card syrix" data-reveal style="--d:1">
+          <div class="syrix-top"><span class="badge-role">{e(c["syrix_role"])}</span></div>
+          <h3>{e(c["syrix_h"])}</h3>
+          <p>{e(c["syrix"])}</p>
+          <ul class="chips-links">{syl}</ul>
+        </div>
+      </div>
+      <div class="card"><ol class="timeline" data-timeline>{path}</ol></div>
+    </div>
   </section>
 
   <section class="sec wrap" id="tools" aria-labelledby="tools-t">
-    {head("tools", c["tools_t"], c["tools_lead"])}
+    {head("tools", c["tools_t"], c["tools_d"])}
     <div class="tools">{tools}</div>
-  </section>
-
-  <section class="sec wrap" id="syrix" aria-labelledby="syrix-t">
-    {head("syrix", c["syrix_t"], c["syrix_d"])}
-    <div class="syrix" data-reveal>
-      <div class="syrix-in">
-        <span class="badge-role">{e(c["syrix_role"])}</span>
-        <h3>{e(c["syrix_h"])}</h3>
-        <p>{e(c["syrix"])}</p>
-        <ul class="chips-links">{syl}</ul>
-      </div>
-    </div>
   </section>
 
   <section class="sec wrap" id="contact" aria-labelledby="contact-t">
     {head("contact", c["contact_t"], c["contact_d"])}
     <div class="contact">
       <div class="card contact-cta" data-reveal>
-        <img src="/assets/logo-mark.webp" width="64" height="64" alt="">
+        <div class="cta-top"><img src="/assets/logo-mark.webp" width="56" height="56" alt=""><p class="now"><span>{e(c["now"])}</span> <strong data-time>--:--</strong><em class="dn" data-dn data-day="{e(c["day"])}" data-night="{e(c["night"])}"></em></p></div>
         <p class="contact-num">{PHONE}</p>
-        <p class="actions"><a class="btn" href="{WA}" target="_blank" rel="noopener" data-magnet><span>{e(c["cta2"])}</span></a><button class="btn btn-2 copy" type="button" data-copy="{PHONE}" data-done="{e(c["copied"])}"><span>{e(c["copy"])}</span></button></p>
+        <p class="actions"><a class="btn" href="{WA}" target="_blank" rel="noopener" data-magnet>{icon("whatsapp", 17, "ic")}<span>{e(c["cta2"])}</span></a><button class="btn btn-2 copy" type="button" data-copy="{PHONE}" data-done="{e(c["copied"])}">{icon("i-copy", 16, "ic")}<span>{e(c["copy"])}</span></button></p>
       </div>
       <ul class="card contacts" data-reveal style="--d:1">{links}</ul>
     </div>
@@ -333,9 +384,18 @@ def page(c):
 <footer class="foot">
   <div class="wrap foot-in">
     <p class="foot-brand"><img src="/assets/logo-mark.webp" width="24" height="24" alt=""><span>© <span data-year>2026</span> {e(c["foot"])}</span></p>
+    <div class="socials">{socials_small}</div>
     <p class="foot-links"><a href="{c["other"]}" hreflang="{c["other_lang"]}" lang="{c["other_lang"]}" data-lang="{c["other_lang"]}">{e(c["other_name"])}</a><a href="#top">{e(c["totop"])}</a></p>
   </div>
 </footer>
+<div class="cmd" hidden role="dialog" aria-modal="true" aria-label="{e(c["search"])}">
+  <div class="cmd-box">
+    <label class="cmd-in">{icon("i-search", 18)}<input type="text" placeholder="{e(c["search_ph"])}" aria-label="{e(c["search_ph"])}" autocomplete="off" spellcheck="false"><kbd>Esc</kbd></label>
+    <ul class="cmd-list" role="listbox"></ul>
+    <p class="cmd-empty" hidden>{e(c["search_empty"])}</p>
+  </div>
+</div>
+<script type="application/json" id="cmd-data">{json.dumps(cmd, ensure_ascii=False)}</script>
 <script src="/assets/site.js" defer></script>
 </body>
 </html>
